@@ -1,0 +1,40 @@
+:root { --green:#2e8b57; --red:#c0392b; --blue:#2c5fb3; --ink:#1d2433; --bg:#f4f6f9; --line:#d5dbe5;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); }
+h1 { font-size: 1.4rem; margin: .4rem 0 1rem; } h2 { font-size: 1.1rem; margin: 0 0 .6rem; }
+button, input, select { font: inherit; min-height: 44px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: inherit; }
+button { cursor: pointer; } button:disabled { opacity: .5; cursor: not-allowed; }
+button.primary { background: var(--blue); color: #fff; border-color: var(--blue); }
+button.danger { background: #fff; color: var(--red); border-color: var(--red); }
+label { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; margin-bottom: 10px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 8px 16px; background: #fff; border-bottom: 1px solid var(--line); }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 4px; flex: 1; }
+.topbar a { padding: 10px 12px; border-radius: 8px; color: var(--ink); text-decoration: none; }
+.topbar a[aria-current="page"] { background: #e7eefb; font-weight: 600; }
+.page { max-width: 960px; margin: 0 auto; padding: 16px; }
+.login { display: grid; place-items: center; min-height: 100vh; padding: 16px; } .login .card { width: min(380px, 100%); }
+.center { text-align: center; margin-top: 3rem; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } .row.between { justify-content: space-between; }
+.msg { padding: 10px 12px; border-radius: 8px; white-space: pre-line; margin: 0 0 12px; }
+.msg.ok { background: #e4f5ea; border: 1px solid var(--green); } .msg.error { background: #fdeaea; border: 1px solid var(--red); }
+.muted { color: #5b6577; font-size: .9rem; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; list-style: none; padding: 0; margin: 0 0 12px; }
+.sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 4px; }
+.sw.free { background: var(--green); } .sw.occupied { background: var(--red); } .sw.transfer { background: #fff; border: 2px dashed var(--blue); }
+.grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 16px; }
+.cell { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 76px; padding: 4px; color: #fff; border: 2px solid transparent; }
+.cell small { font-size: .7rem; overflow: hidden; text-overflow: ellipsis; max-width: 100%; white-space: nowrap; }
+.cell.free { background: var(--green); } .cell.occupied { background: var(--red); }
+.cell.transfer { background: #fff; color: var(--blue); border: 2px dashed var(--blue); }
+.cell.sel { outline: 3px solid var(--ink); outline-offset: 2px; }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 6px 14px; margin: 0 0 12px; } .facts dd { margin: 0; }
+.bar { height: 12px; background: #e2e6ee; border-radius: 6px; overflow: hidden; margin-bottom: 4px; } .bar span { display: block; height: 100%; background: var(--green); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.stat { margin: 0; display: flex; flex-direction: column; } .stat b { font-size: 1.8rem; }
+.chart { width: 100%; height: auto; max-height: 300px; } .scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; } th, td { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.overlay { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: grid; place-items: center; padding: 12px; z-index: 10; }
+.dialog { width: min(440px, 100%); max-height: 95vh; overflow-y: auto; margin: 0; }
+@media (max-width: 520px) { .cell { min-height: 64px; font-size: .85rem; } .cell small { display: none; } .who { order: 3; } }
