@@ -1,4 +1,4 @@
-const BASE = (__API_BASE_URL__ || '').replace(/\/$/, '');
+const BASE = 'https://warehouse-backend-hgqo.onrender.com';
 const KEY = 'wms_token';
 
 export const getToken = () => localStorage.getItem(KEY);
